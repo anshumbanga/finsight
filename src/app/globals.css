@@ -1,0 +1,9 @@
+@import "tailwindcss";
+:root{--bg:#F8FAFC;--card:#fff;--ink:#0F172A;--muted:#64748B;--line:#E2E8F0;--brand:#166534;color-scheme:light}
+:root.dark{--bg:#0B1220;--card:#131C2E;--ink:#F1F5F9;--muted:#94A3B8;--line:#26334A;--brand:#22C55E;color-scheme:dark}
+@theme inline{--color-bg:var(--bg);--color-card:var(--card);--color-ink:var(--ink);--color-muted:var(--muted);--color-line:var(--line);--color-brand:var(--brand)}
+body{background:var(--bg);color:var(--ink);font-family:ui-sans-serif,system-ui,sans-serif}
+@layer components{
+.btn{@apply inline-block rounded-lg bg-brand px-5 py-2.5 font-semibold text-white dark:text-black}
+.card{@apply rounded-xl border border-line bg-card p-5}
+}
